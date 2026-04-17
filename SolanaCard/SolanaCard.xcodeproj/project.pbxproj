@@ -1,0 +1,589 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		BF0000000000000000000001 /* SolanaCardApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000001 /* SolanaCardApp.swift */; };
+		BF0000000000000000000002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000002 /* ContentView.swift */; };
+		BF0000000000000000000003 /* Wallet.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000003 /* Wallet.swift */; };
+		BF0000000000000000000004 /* CreditCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000004 /* CreditCard.swift */; };
+		BF0000000000000000000005 /* CollateralPosition.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000005 /* CollateralPosition.swift */; };
+		BF0000000000000000000006 /* Transaction.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000006 /* Transaction.swift */; };
+		BF0000000000000000000007 /* Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000007 /* Extensions.swift */; };
+		BF0000000000000000000008 /* CreditEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000008 /* CreditEngine.swift */; };
+		BF0000000000000000000009 /* KeychainService.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000009 /* KeychainService.swift */; };
+		BF000000000000000000000A /* PriceService.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF000000000000000000000A /* PriceService.swift */; };
+		BF000000000000000000000B /* SolanaRPCService.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF000000000000000000000B /* SolanaRPCService.swift */; };
+		BF000000000000000000000C /* WalletConnectService.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF000000000000000000000C /* WalletConnectService.swift */; };
+		BF000000000000000000000D /* DashboardViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF000000000000000000000D /* DashboardViewModel.swift */; };
+		BF000000000000000000000E /* OnboardingViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF000000000000000000000E /* OnboardingViewModel.swift */; };
+		BF000000000000000000000F /* WelcomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF000000000000000000000F /* WelcomeView.swift */; };
+		BF0000000000000000000010 /* WalletConnectView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000010 /* WalletConnectView.swift */; };
+		BF0000000000000000000011 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000011 /* DashboardView.swift */; };
+		BF0000000000000000000012 /* CardDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000012 /* CardDetailView.swift */; };
+		BF0000000000000000000013 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000013 /* SettingsView.swift */; };
+		BF0000000000000000000014 /* CollateralManagerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000014 /* CollateralManagerView.swift */; };
+		BF0000000000000000000015 /* TransactionHistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000015 /* TransactionHistoryView.swift */; };
+		BF0000000000000000000016 /* GradientCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000016 /* GradientCardView.swift */; };
+		BF0000000000000000000017 /* StatBadge.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000017 /* StatBadge.swift */; };
+		BF0000000000000000000018 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000019 /* Assets.xcassets */; };
+		BF0000000000000000000019 /* SolanaCardTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF000000000000000000001B /* SolanaCardTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		FF0000000000000000000001 /* SolanaCardApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SolanaCardApp.swift; sourceTree = "<group>"; };
+		FF0000000000000000000002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		FF0000000000000000000003 /* Wallet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Wallet.swift; sourceTree = "<group>"; };
+		FF0000000000000000000004 /* CreditCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CreditCard.swift; sourceTree = "<group>"; };
+		FF0000000000000000000005 /* CollateralPosition.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CollateralPosition.swift; sourceTree = "<group>"; };
+		FF0000000000000000000006 /* Transaction.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Transaction.swift; sourceTree = "<group>"; };
+		FF0000000000000000000007 /* Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Extensions.swift; sourceTree = "<group>"; };
+		FF0000000000000000000008 /* CreditEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CreditEngine.swift; sourceTree = "<group>"; };
+		FF0000000000000000000009 /* KeychainService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainService.swift; sourceTree = "<group>"; };
+		FF000000000000000000000A /* PriceService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PriceService.swift; sourceTree = "<group>"; };
+		FF000000000000000000000B /* SolanaRPCService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SolanaRPCService.swift; sourceTree = "<group>"; };
+		FF000000000000000000000C /* WalletConnectService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WalletConnectService.swift; sourceTree = "<group>"; };
+		FF000000000000000000000D /* DashboardViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardViewModel.swift; sourceTree = "<group>"; };
+		FF000000000000000000000E /* OnboardingViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingViewModel.swift; sourceTree = "<group>"; };
+		FF000000000000000000000F /* WelcomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WelcomeView.swift; sourceTree = "<group>"; };
+		FF0000000000000000000010 /* WalletConnectView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WalletConnectView.swift; sourceTree = "<group>"; };
+		FF0000000000000000000011 /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		FF0000000000000000000012 /* CardDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardDetailView.swift; sourceTree = "<group>"; };
+		FF0000000000000000000013 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		FF0000000000000000000014 /* CollateralManagerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CollateralManagerView.swift; sourceTree = "<group>"; };
+		FF0000000000000000000015 /* TransactionHistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransactionHistoryView.swift; sourceTree = "<group>"; };
+		FF0000000000000000000016 /* GradientCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GradientCardView.swift; sourceTree = "<group>"; };
+		FF0000000000000000000017 /* StatBadge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatBadge.swift; sourceTree = "<group>"; };
+		FF0000000000000000000018 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		FF0000000000000000000019 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; name = Assets.xcassets; sourceTree = "<group>"; };
+		FF000000000000000000001A /* SolanaCard.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SolanaCard.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		FF000000000000000000001B /* SolanaCardTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SolanaCardTests.swift; sourceTree = "<group>"; };
+		FF000000000000000000001C /* SolanaCardTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SolanaCardTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		BP0000000000000000000003 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BP0000000000000000000005 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		GG0000000000000000000001 /* root */ = {
+			isa = PBXGroup;
+			children = (
+				GG0000000000000000000002 /* SolanaCard */,
+				GG000000000000000000000D /* SolanaCardTests */,
+				GG000000000000000000000C /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		GG0000000000000000000002 /* SolanaCard */ = {
+			isa = PBXGroup;
+			children = (
+				FF0000000000000000000001 /* SolanaCardApp.swift */,
+				FF0000000000000000000002 /* ContentView.swift */,
+				FF0000000000000000000018 /* Info.plist */,
+				FF0000000000000000000019 /* Assets.xcassets */,
+				GG0000000000000000000003 /* Models */,
+				GG0000000000000000000004 /* Services */,
+				GG0000000000000000000005 /* ViewModels */,
+				GG0000000000000000000006 /* Views */,
+			);
+			path = SolanaCard;
+			sourceTree = "<group>";
+		};
+		GG0000000000000000000003 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				FF0000000000000000000003 /* Wallet.swift */,
+				FF0000000000000000000004 /* CreditCard.swift */,
+				FF0000000000000000000005 /* CollateralPosition.swift */,
+				FF0000000000000000000006 /* Transaction.swift */,
+				FF0000000000000000000007 /* Extensions.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		GG0000000000000000000004 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				FF0000000000000000000008 /* CreditEngine.swift */,
+				FF0000000000000000000009 /* KeychainService.swift */,
+				FF000000000000000000000A /* PriceService.swift */,
+				FF000000000000000000000B /* SolanaRPCService.swift */,
+				FF000000000000000000000C /* WalletConnectService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		GG0000000000000000000005 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				FF000000000000000000000D /* DashboardViewModel.swift */,
+				FF000000000000000000000E /* OnboardingViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		GG0000000000000000000006 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				GG0000000000000000000007 /* Onboarding */,
+				GG0000000000000000000008 /* Dashboard */,
+				GG0000000000000000000009 /* Collateral */,
+				GG000000000000000000000A /* Transactions */,
+				GG000000000000000000000B /* Components */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		GG0000000000000000000007 /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				FF000000000000000000000F /* WelcomeView.swift */,
+				FF0000000000000000000010 /* WalletConnectView.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		GG0000000000000000000008 /* Dashboard */ = {
+			isa = PBXGroup;
+			children = (
+				FF0000000000000000000011 /* DashboardView.swift */,
+				FF0000000000000000000012 /* CardDetailView.swift */,
+				FF0000000000000000000013 /* SettingsView.swift */,
+			);
+			path = Dashboard;
+			sourceTree = "<group>";
+		};
+		GG0000000000000000000009 /* Collateral */ = {
+			isa = PBXGroup;
+			children = (
+				FF0000000000000000000014 /* CollateralManagerView.swift */,
+			);
+			path = Collateral;
+			sourceTree = "<group>";
+		};
+		GG000000000000000000000A /* Transactions */ = {
+			isa = PBXGroup;
+			children = (
+				FF0000000000000000000015 /* TransactionHistoryView.swift */,
+			);
+			path = Transactions;
+			sourceTree = "<group>";
+		};
+		GG000000000000000000000B /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				FF0000000000000000000016 /* GradientCardView.swift */,
+				FF0000000000000000000017 /* StatBadge.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		GG000000000000000000000C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				FF000000000000000000001A /* SolanaCard.app */,
+				FF000000000000000000001C /* SolanaCardTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		GG000000000000000000000D /* SolanaCardTests */ = {
+			isa = PBXGroup;
+			children = (
+				FF000000000000000000001B /* SolanaCardTests.swift */,
+			);
+			path = SolanaCardTests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		TT0000000000000000000001 /* SolanaCard */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CL0000000000000000000002 /* Build configuration list for PBXNativeTarget "SolanaCard" */;
+			buildPhases = (
+				BP0000000000000000000001 /* Sources */,
+				BP0000000000000000000002 /* Resources */,
+				BP0000000000000000000003 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SolanaCard;
+			productName = SolanaCard;
+			productReference = FF000000000000000000001A /* SolanaCard.app */;
+			productType = "com.apple.product-type.application";
+		};
+		TT0000000000000000000002 /* SolanaCardTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CL0000000000000000000003 /* Build configuration list for PBXNativeTarget "SolanaCardTests" */;
+			buildPhases = (
+				BP0000000000000000000004 /* Sources */,
+				BP0000000000000000000005 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SolanaCardTests;
+			productName = SolanaCardTests;
+			productReference = FF000000000000000000001C /* SolanaCardTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		PR0000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					TT0000000000000000000001 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+					TT0000000000000000000002 = {
+						CreatedOnToolsVersion = 15.0;
+						TestTargetID = TT0000000000000000000001;
+					};
+				};
+			};
+			buildConfigurationList = CL0000000000000000000001 /* Build configuration list for PBXProject "SolanaCard" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = GG0000000000000000000001;
+			productRefGroup = GG000000000000000000000C /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				TT0000000000000000000001 /* SolanaCard */,
+				TT0000000000000000000002 /* SolanaCardTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		BP0000000000000000000002 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BF0000000000000000000018 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		BP0000000000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BF0000000000000000000001 /* SolanaCardApp.swift in Sources */,
+				BF0000000000000000000002 /* ContentView.swift in Sources */,
+				BF0000000000000000000003 /* Wallet.swift in Sources */,
+				BF0000000000000000000004 /* CreditCard.swift in Sources */,
+				BF0000000000000000000005 /* CollateralPosition.swift in Sources */,
+				BF0000000000000000000006 /* Transaction.swift in Sources */,
+				BF0000000000000000000007 /* Extensions.swift in Sources */,
+				BF0000000000000000000008 /* CreditEngine.swift in Sources */,
+				BF0000000000000000000009 /* KeychainService.swift in Sources */,
+				BF000000000000000000000A /* PriceService.swift in Sources */,
+				BF000000000000000000000B /* SolanaRPCService.swift in Sources */,
+				BF000000000000000000000C /* WalletConnectService.swift in Sources */,
+				BF000000000000000000000D /* DashboardViewModel.swift in Sources */,
+				BF000000000000000000000E /* OnboardingViewModel.swift in Sources */,
+				BF000000000000000000000F /* WelcomeView.swift in Sources */,
+				BF0000000000000000000010 /* WalletConnectView.swift in Sources */,
+				BF0000000000000000000011 /* DashboardView.swift in Sources */,
+				BF0000000000000000000012 /* CardDetailView.swift in Sources */,
+				BF0000000000000000000013 /* SettingsView.swift in Sources */,
+				BF0000000000000000000014 /* CollateralManagerView.swift in Sources */,
+				BF0000000000000000000015 /* TransactionHistoryView.swift in Sources */,
+				BF0000000000000000000016 /* GradientCardView.swift in Sources */,
+				BF0000000000000000000017 /* StatBadge.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BP0000000000000000000004 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BF0000000000000000000019 /* SolanaCardTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		BC0000000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		BC0000000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		BC0000000000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = SolanaCard/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = NO;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.solanacard.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		BC0000000000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = SolanaCard/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = NO;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.solanacard.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		BC0000000000000000000005 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.solanacard.app.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SolanaCard.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/SolanaCard";
+			};
+			name = Debug;
+		};
+		BC0000000000000000000006 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.solanacard.app.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SolanaCard.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/SolanaCard";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		CL0000000000000000000001 /* Build configuration list for PBXProject "SolanaCard" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BC0000000000000000000001 /* Debug */,
+				BC0000000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CL0000000000000000000002 /* Build configuration list for PBXNativeTarget "SolanaCard" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BC0000000000000000000003 /* Debug */,
+				BC0000000000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CL0000000000000000000003 /* Build configuration list for PBXNativeTarget "SolanaCardTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BC0000000000000000000005 /* Debug */,
+				BC0000000000000000000006 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+	};
+	rootObject = PR0000000000000000000001 /* Project object */;
+}
